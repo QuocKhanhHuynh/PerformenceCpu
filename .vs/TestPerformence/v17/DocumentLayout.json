@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\my_work\\CPU_Performence\\TestPerformence\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{07CD7127-0B88-494C-8C69-6FB270294406}|TestPerformence\\TestPerformence.csproj|c:\\my_work\\cpu_performence\\testperformence\\testperformence\\ocr\\utils\\detectlabelfromimagev2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07CD7127-0B88-494C-8C69-6FB270294406}|TestPerformence\\TestPerformence.csproj|solutionrelative:testperformence\\ocr\\utils\\detectlabelfromimagev2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07CD7127-0B88-494C-8C69-6FB270294406}|TestPerformence\\TestPerformence.csproj|c:\\my_work\\cpu_performence\\testperformence\\testperformence\\ocr\\utils\\performence\\estimateperformence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07CD7127-0B88-494C-8C69-6FB270294406}|TestPerformence\\TestPerformence.csproj|solutionrelative:testperformence\\ocr\\utils\\performence\\estimateperformence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07CD7127-0B88-494C-8C69-6FB270294406}|TestPerformence\\TestPerformence.csproj|c:\\my_work\\cpu_performence\\testperformence\\testperformence\\ocr\\utils\\performence\\performenceinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07CD7127-0B88-494C-8C69-6FB270294406}|TestPerformence\\TestPerformence.csproj|solutionrelative:testperformence\\ocr\\utils\\performence\\performenceinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07CD7127-0B88-494C-8C69-6FB270294406}|TestPerformence\\TestPerformence.csproj|c:\\my_work\\cpu_performence\\testperformence\\testperformence\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07CD7127-0B88-494C-8C69-6FB270294406}|TestPerformence\\TestPerformence.csproj|solutionrelative:testperformence\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07CD7127-0B88-494C-8C69-6FB270294406}|TestPerformence\\TestPerformence.csproj|c:\\my_work\\cpu_performence\\testperformence\\testperformence\\ocr\\utils\\performanceaccumulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07CD7127-0B88-494C-8C69-6FB270294406}|TestPerformence\\TestPerformence.csproj|solutionrelative:testperformence\\ocr\\utils\\performanceaccumulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07CD7127-0B88-494C-8C69-6FB270294406}|TestPerformence\\TestPerformence.csproj|c:\\my_work\\cpu_performence\\testperformence\\testperformence\\ocr\\utils\\getrectanglearoundqr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07CD7127-0B88-494C-8C69-6FB270294406}|TestPerformence\\TestPerformence.csproj|solutionrelative:testperformence\\ocr\\utils\\getrectanglearoundqr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07CD7127-0B88-494C-8C69-6FB270294406}|TestPerformence\\TestPerformence.csproj|C:\\my_work\\CPU_Performence\\TestPerformence\\testperformence\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{07CD7127-0B88-494C-8C69-6FB270294406}|TestPerformence\\TestPerformence.csproj|solutionrelative:testperformence\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07CD7127-0B88-494C-8C69-6FB270294406}|TestPerformence\\TestPerformence.csproj|c:\\my_work\\cpu_performence\\testperformence\\testperformence\\ocr\\utils\\yolo11seg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07CD7127-0B88-494C-8C69-6FB270294406}|TestPerformence\\TestPerformence.csproj|solutionrelative:testperformence\\ocr\\utils\\yolo11seg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DetectLabelFromImageV2.cs",
+              "DocumentMoniker": "C:\\my_work\\CPU_Performence\\TestPerformence\\TestPerformence\\OCR\\Utils\\DetectLabelFromImageV2.cs",
+              "RelativeDocumentMoniker": "TestPerformence\\OCR\\Utils\\DetectLabelFromImageV2.cs",
+              "ToolTip": "C:\\my_work\\CPU_Performence\\TestPerformence\\TestPerformence\\OCR\\Utils\\DetectLabelFromImageV2.cs",
+              "RelativeToolTip": "TestPerformence\\OCR\\Utils\\DetectLabelFromImageV2.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAkwDUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T16:07:34.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EstimatePerformence.cs",
+              "DocumentMoniker": "C:\\my_work\\CPU_Performence\\TestPerformence\\TestPerformence\\OCR\\Utils\\Performence\\EstimatePerformence.cs",
+              "RelativeDocumentMoniker": "TestPerformence\\OCR\\Utils\\Performence\\EstimatePerformence.cs",
+              "ToolTip": "C:\\my_work\\CPU_Performence\\TestPerformence\\TestPerformence\\OCR\\Utils\\Performence\\EstimatePerformence.cs",
+              "RelativeToolTip": "TestPerformence\\OCR\\Utils\\Performence\\EstimatePerformence.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T15:40:14.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PerformenceInfo.cs",
+              "DocumentMoniker": "C:\\my_work\\CPU_Performence\\TestPerformence\\TestPerformence\\OCR\\Utils\\Performence\\PerformenceInfo.cs",
+              "RelativeDocumentMoniker": "TestPerformence\\OCR\\Utils\\Performence\\PerformenceInfo.cs",
+              "ToolTip": "C:\\my_work\\CPU_Performence\\TestPerformence\\TestPerformence\\OCR\\Utils\\Performence\\PerformenceInfo.cs",
+              "RelativeToolTip": "TestPerformence\\OCR\\Utils\\Performence\\PerformenceInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T15:38:50.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PerformanceAccumulator.cs",
+              "DocumentMoniker": "C:\\my_work\\CPU_Performence\\TestPerformence\\TestPerformence\\OCR\\Utils\\PerformanceAccumulator.cs",
+              "RelativeDocumentMoniker": "TestPerformence\\OCR\\Utils\\PerformanceAccumulator.cs",
+              "ToolTip": "C:\\my_work\\CPU_Performence\\TestPerformence\\TestPerformence\\OCR\\Utils\\PerformanceAccumulator.cs",
+              "RelativeToolTip": "TestPerformence\\OCR\\Utils\\PerformanceAccumulator.cs",
+              "ViewState": "AgIAALYAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T15:29:46.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GetRectangleAroundQR.cs",
+              "DocumentMoniker": "C:\\my_work\\CPU_Performence\\TestPerformence\\TestPerformence\\OCR\\Utils\\GetRectangleAroundQR.cs",
+              "RelativeDocumentMoniker": "TestPerformence\\OCR\\Utils\\GetRectangleAroundQR.cs",
+              "ToolTip": "C:\\my_work\\CPU_Performence\\TestPerformence\\TestPerformence\\OCR\\Utils\\GetRectangleAroundQR.cs",
+              "RelativeToolTip": "TestPerformence\\OCR\\Utils\\GetRectangleAroundQR.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T15:29:16.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Yolo11Seg.cs",
+              "DocumentMoniker": "C:\\my_work\\CPU_Performence\\TestPerformence\\TestPerformence\\OCR\\Utils\\Yolo11Seg.cs",
+              "RelativeDocumentMoniker": "TestPerformence\\OCR\\Utils\\Yolo11Seg.cs",
+              "ToolTip": "C:\\my_work\\CPU_Performence\\TestPerformence\\TestPerformence\\OCR\\Utils\\Yolo11Seg.cs",
+              "RelativeToolTip": "TestPerformence\\OCR\\Utils\\Yolo11Seg.cs",
+              "ViewState": "AgIAAC0BAAAAAAAAAIAxwDsBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T15:15:57.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\my_work\\CPU_Performence\\TestPerformence\\TestPerformence\\Form1.cs",
+              "RelativeDocumentMoniker": "TestPerformence\\Form1.cs",
+              "ToolTip": "C:\\my_work\\CPU_Performence\\TestPerformence\\TestPerformence\\Form1.cs",
+              "RelativeToolTip": "TestPerformence\\Form1.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAADgv4sAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T14:47:48.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\my_work\\CPU_Performence\\TestPerformence\\TestPerformence\\Form1.cs",
+              "RelativeDocumentMoniker": "TestPerformence\\Form1.cs",
+              "ToolTip": "C:\\my_work\\CPU_Performence\\TestPerformence\\TestPerformence\\Form1.cs [Design]",
+              "RelativeToolTip": "TestPerformence\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T13:58:43.826Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
